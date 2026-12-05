@@ -28,9 +28,12 @@ def slide_cover(c, n):
     s = S.lattice(c['bg'], c['line']) + logo() + counter(1, n)
     s += card(90, 300, 900, 760, rot=-2)
     s += f'<g transform="rotate(-2 540 680)">'
-    s += hand(150, 430, c['cover_note'], 66)
-    s += lines(150, 560, c['cover_title'], 120, 130)
-    s += T(150, 560 + 130 * len(c['cover_title']) + 20, c['cover_sub'], 46, wt=400, fill=MUTED) + '</g>'
+    # Elena 5.12: no subtitle; note + title centred vertically in the card
+    n = len(c['cover_title']); top = 700 - (90 + 130 * n) // 2
+    s += hand(150, top + 40, c['cover_note'], 66)
+    s += lines(150, top + 40 + 130, c['cover_title'], 120, 130)
+    if c.get('cover_sub'): s += T(150, top + 40 + 130 * (n + 1), c['cover_sub'], 46, wt=400, fill=MUTED)
+    s += '</g>'
     s += hand(990, 1240, 'листайте →', 72, fill=INK, anchor='end')
     return s
 

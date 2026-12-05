@@ -4,12 +4,11 @@
  "card": {
   "bg": "#FFCB3D",
   "line": "#F29A1F",
-  "cover_note": "один глагол — пять сочетаний",
+  "cover_note": "один глагол",
   "cover_title": [
    "5 сочетаний",
    "с make"
   ],
-  "cover_sub": "где по-русски «делать» и не только",
   "bg_items": [
    "#B4EAF6",
    "#DDF3D0",
