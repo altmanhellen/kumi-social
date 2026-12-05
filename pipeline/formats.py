@@ -91,13 +91,13 @@ def reel_frames(spec, out):
     # 2 wrong
     s = bg + logo(56, 120) + card(80, 620, 920, 620, rot=-2)
     s += '<g transform="rotate(-2 540 930)">' + hand(140, 760, c['wrong_note'], 70)
-    s += T(140, 950, c['wrong'] + '?', 112)  # Elena 5.12: no strike here, a question mark
+    s += T(140, 950, c['wrong'] + '?', c.get('wrong_size', 112))  # Elena 5.12: no strike here, a question mark
     s += (T(140, 1100, c['wrong_why'], 48, wt=400, fill=MUTED) if c.get('wrong_why') else '') + '</g>'
     f.append(s)
     # 3 right (Elena 5.12): right phrase big in green Caveat, the calque below at frame-2 size, red and struck
     s = bg + logo(56, 120) + card(80, 620, 920, 620, rot=-2)
-    s += '<g transform="rotate(-2 540 930)">' + hand(140, 840, c['right'], 172, fill=GREEN)
-    s += T(140, 1000, c['wrong'], 112, fill=RED) + strike(140, 962, c['wrong_w_strike'], sw=11)
+    s += '<g transform="rotate(-2 540 930)">' + hand(140, 840, c['right'], c.get('right_size', 172), fill=GREEN)
+    s += T(140, 1000, c['wrong'], c.get('wrong_size', 112), fill=RED) + strike(140, 1000 - int(c.get('wrong_size', 112) * .34), c['wrong_w_strike'], sw=11)
     s += T(140, 1110, c['right_ru'], 56, wt=400, fill=MUTED) + '</g>'
     f.append(s)
     # 4 example

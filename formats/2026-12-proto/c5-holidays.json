@@ -1,0 +1,118 @@
+{
+ "slug": "c5-holidays",
+ "format": "carousel",
+ "card": {
+  "bg": "#E5484D",
+  "line": "#C7323A",
+  "cover_note": "Рождество и Новый год",
+  "cover_title": [
+   "5 сочетаний",
+   "к праздникам"
+  ],
+  "bg_items": [
+   "#DDF3D0",
+   "#FFE1D2",
+   "#FFF0B3",
+   "#B4EAF6",
+   "#E6DCFB"
+  ],
+  "items": [
+   {
+    "note": "место для ёлки",
+    "en": "make room",
+    "ru": "освободить место, подвинуться",
+    "ex": [
+     "We moved the sofa to make",
+     "room for the Christmas tree."
+    ],
+    "ex_ru": [
+     "Мы передвинули диван, чтобы освободить",
+     "место для ёлки."
+    ]
+   },
+   {
+    "note": "тост за столом",
+    "en": "say a few words",
+    "ru": "сказать пару слов (выступить)",
+    "ex": [
+     "Before we start dinner,",
+     "I'd like to say a few words",
+     "about Anna."
+    ],
+    "ex_ru": [
+     "Прежде чем мы начнём ужинать, я хотел",
+     "бы сказать пару слов об Анне."
+    ],
+    "size": 112
+   },
+   {
+    "note": "про праздничный ужин",
+    "en": "absolutely delicious",
+    "ru": "невероятно вкусный",
+    "ex": [
+     "Thank you for dinner — the",
+     "fish was absolutely delicious!"
+    ],
+    "ex_ru": [
+     "Спасибо за ужин — рыба была просто",
+     "восхитительной!"
+    ],
+    "size": 92
+   },
+   {
+    "note": "когда открыли подарок",
+    "en": "smile broadly",
+    "ru": "широко улыбаться",
+    "ex": [
+     "When she opened the present,",
+     "she smiled broadly and hugged",
+     "us all."
+    ],
+    "ex_ru": [
+     "Открыв подарок, она широко улыбнулась",
+     "и обняла всех нас."
+    ],
+    "size": 118
+   },
+   {
+    "note": "под бой курантов",
+    "en": "come true",
+    "ru": "сбыться",
+    "ex": [
+     "I hope all your wishes",
+     "come true this year!"
+    ],
+    "ex_ru": [
+     "Пусть в этом году сбудутся все твои",
+     "желания!"
+    ]
+   }
+  ],
+  "bg_final": "#0E5A3A",
+  "dot_final": "#2E7D57",
+  "final_note": "шпаргалка",
+  "final_rows": [
+   [
+    "make room",
+    "освободить место"
+   ],
+   [
+    "say a few words",
+    "сказать пару слов (выступить)"
+   ],
+   [
+    "absolutely delicious",
+    "невероятно вкусный"
+   ],
+   [
+    "smile broadly",
+    "широко улыбаться"
+   ],
+   [
+    "come true",
+    "сбыться"
+   ]
+  ],
+  "final_cta": "Сохраните 📌"
+ }
+}

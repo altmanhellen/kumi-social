@@ -1,0 +1,41 @@
+{
+ "slug": "r2-come-true",
+ "format": "reel",
+ "card": {
+  "bg": "#0E5A3A",
+  "line": "#2E7D57",
+  "hook_note": "как сказать по-английски",
+  "hook": [
+   "«мечта",
+   "сбылась»?"
+  ],
+  "wrong_note": "первое, что приходит в голову",
+  "wrong": "my dream realised",
+  "wrong_w_strike": 740,
+  "right_note": "",
+  "right": "my dream came true",
+  "right_ru": "мечта сбылась",
+  "wrong_why": "",
+  "ex": [
+   "I hope all your wishes",
+   "come true this year!"
+  ],
+  "ex_ru": [
+   "Пусть в этом году сбудутся",
+   "все твои желания!"
+  ],
+  "bg_out": "#E5484D",
+  "dot_out": "#F07A7E",
+  "outro_note": "с наступающим!",
+  "outro": "ещё 325 сочетаний — в Kumi",
+  "durations": [
+   2.2,
+   2.4,
+   2.8,
+   3.8,
+   2.6
+  ],
+  "wrong_size": 80,
+  "right_size": 118
+ }
+}
