@@ -25,11 +25,11 @@
   "a2.make-money": "w48-05-money",
   "a2.save-money": "w48-05-money",
   "a2.borrow-money": "w48-05-money",
-  "a2.do-homework": "c1-do-or-make",
-  "a2.do-the-shopping": "c1-do-or-make",
-  "a2.make-a-plan": "c1-do-or-make",
-  "a2.make-a-phone-call": "c1-do-or-make",
-  "b1.make-progress": "c1-do-or-make",
-  "a2.take-a-break": "r1-take-a-break"
+  "a2.make-a-plan": "c1-make",
+  "a2.make-a-phone-call": "c1-make",
+  "b1.make-progress": "c1-make",
+  "a2.take-a-break": "r1-take-a-break",
+  "a2.make-friends": "c1-make",
+  "b1.make-an-appointment": "c1-make"
  }
 }

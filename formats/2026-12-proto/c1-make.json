@@ -1,15 +1,15 @@
 {
- "slug": "c1-do-or-make",
+ "slug": "c1-make",
  "format": "carousel",
  "card": {
   "bg": "#FFCB3D",
   "line": "#F29A1F",
-  "cover_note": "делать — это do или make?",
+  "cover_note": "один глагол — пять сочетаний",
   "cover_title": [
-   "5 сочетаний,",
-   "где путаются"
+   "5 сочетаний",
+   "с make"
   ],
-  "cover_sub": "и как сказать правильно",
+  "cover_sub": "где по-русски «делать» и не только",
   "bg_items": [
    "#B4EAF6",
    "#DDF3D0",
@@ -19,38 +19,7 @@
   ],
   "items": [
    {
-    "note": "домашку не «make»",
-    "en": "do homework",
-    "ru": "делать домашнее задание",
-    "wrong": "make homework",
-    "wrong_w": 370,
-    "ex": [
-     "I usually do my homework",
-     "after dinner."
-    ],
-    "ex_ru": [
-     "Обычно я делаю домашнее задание",
-     "после ужина."
-    ]
-   },
-   {
-    "note": "покупки тоже do",
-    "en": "do the shopping",
-    "size": 118,
-    "ru": "закупаться, ходить за покупками",
-    "wrong": "make shopping",
-    "wrong_w": 330,
-    "ex": [
-     "My dad usually does",
-     "the shopping on Fridays."
-    ],
-    "ex_ru": [
-     "Папа обычно закупается продуктами",
-     "по пятницам."
-    ]
-   },
-   {
-    "note": "а план — make",
+    "note": "план не «do»",
     "en": "make a plan",
     "ru": "составить план",
     "wrong": "do a plan",
@@ -92,21 +61,41 @@
     "ex_ru": [
      "Если заниматься каждый день,",
      "быстро будешь делать успехи."
+    ],
+    "size": 118
+   },
+   {
+    "note": "друзей тоже «делают»",
+    "en": "make friends",
+    "ru": "заводить друзей, подружиться",
+    "ex": [
+     "It isn't always easy to make",
+     "friends in a new city."
+    ],
+    "ex_ru": [
+     "В новом городе не всегда легко",
+     "завести друзей."
+    ]
+   },
+   {
+    "note": "к врачу — make",
+    "en": "make an appointment",
+    "ru": "записаться на приём",
+    "size": 86,
+    "ex": [
+     "I need to make an appointment",
+     "with the dentist."
+    ],
+    "ex_ru": [
+     "Мне нужно записаться",
+     "к стоматологу."
     ]
    }
   ],
   "bg_final": "#094ECD",
   "dot_final": "#3B6FE0",
-  "final_note": "шпаргалка",
+  "final_note": "шпаргалка: make",
   "final_rows": [
-   [
-    "do homework",
-    "делать домашку"
-   ],
-   [
-    "do the shopping",
-    "закупаться"
-   ],
    [
     "make a plan",
     "составить план"
@@ -118,6 +107,14 @@
    [
     "make progress",
     "делать успехи"
+   ],
+   [
+    "make friends",
+    "заводить друзей"
+   ],
+   [
+    "make an appointment",
+    "записаться на приём"
    ]
   ],
   "final_cta": "Сохраните 📌"
