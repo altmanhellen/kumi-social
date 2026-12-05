@@ -1,0 +1,39 @@
+{
+ "slug": "r1-take-a-break",
+ "format": "reel",
+ "card": {
+  "bg": "#B4EAF6",
+  "line": "#7FCBE0",
+  "hook_note": "как сказать по-английски",
+  "hook": [
+   "«сделать",
+   "перерыв»?"
+  ],
+  "wrong_note": "первое, что приходит в голову",
+  "wrong": "make a break",
+  "wrong_w": 820,
+  "wrong_why": "",
+  "right_note": "правильно",
+  "right": "take a break",
+  "right_ru": "сделать перерыв",
+  "ex": [
+   "We've worked for three hours.",
+   "Let's take a break."
+  ],
+  "ex_ru": [
+   "Мы работаем уже три часа.",
+   "Давай сделаем перерыв."
+  ],
+  "bg_out": "#FFCB3D",
+  "dot_out": "#F29A1F",
+  "outro_note": "сохраните, чтобы не забыть",
+  "outro": "ещё 325 сочетаний — в Kumi",
+  "durations": [
+   2.2,
+   2.2,
+   2.6,
+   3.6,
+   2.4
+  ]
+ }
+}
