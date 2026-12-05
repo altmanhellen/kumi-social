@@ -45,6 +45,11 @@
   "a2.do-the-dishes": "c4-do",
   "a2.do-the-shopping": "c4-do",
   "a2.do-exercise": "c4-do",
-  "a2.do-your-best": "c4-do"
+  "a2.do-your-best": "c4-do",
+  "b2.make-room": "c5-holidays",
+  "b1.say-a-few-words": "c5-holidays",
+  "b1.absolutely-delicious": "c5-holidays",
+  "b2.smile-broadly": "c5-holidays",
+  "b1.come-true": "c5-holidays, r2-come-true"
  }
 }

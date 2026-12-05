@@ -302,5 +302,23 @@
   "publish_at": "2027-01-01T17:00:00+00:00",
   "approved": true,
   "status": "draft"
+ },
+ {
+  "slug": "c5-holidays",
+  "format": "carousel",
+  "images": [
+   "formats/2026-12-proto/c5-holidays-01.png",
+   "formats/2026-12-proto/c5-holidays-02.png",
+   "formats/2026-12-proto/c5-holidays-03.png",
+   "formats/2026-12-proto/c5-holidays-04.png",
+   "formats/2026-12-proto/c5-holidays-05.png",
+   "formats/2026-12-proto/c5-holidays-06.png",
+   "formats/2026-12-proto/c5-holidays-07.png"
+  ],
+  "caption": "5 сочетаний к Рождеству и Новому году 🎄 Листайте →\n\n✅ make room — освободить место\n✅ say a few words — сказать пару слов (тост)\n✅ absolutely delicious — невероятно вкусный\n✅ smile broadly — широко улыбаться\n✅ come true — сбыться\n\n📌 Сохраните шпаргалку с последнего слайда.\nВсе 326 сочетаний — в Kumi, ссылка в профиле.\n\n#английский #учиманглийский #коллокации #englishcollocations #разговорныйанглийский",
+  "threads_text": "5 сочетаний к Рождеству и Новому году 🎄 Листайте →\n\n✅ make room — освободить место\n✅ say a few words — сказать пару слов (тост)\n✅ absolutely delicious — невероятно вкусный\n✅ smile broadly — широко улыбаться\n✅ come true — сбыться\n\n📌 Сохраните шпаргалку с последнего слайда.\nВсе 326 сочетаний — в Kumi, ссылка в профиле.",
+  "publish_at": "2026-12-20T17:00:00+00:00",
+  "approved": false,
+  "status": "draft"
  }
 ]
