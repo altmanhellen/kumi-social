@@ -4,7 +4,7 @@ Auth: tokens are injected by the environment's network secrets as 'Authorization
 Env: MEDIA_BASE (public base URL of the images, e.g. raw GitHub URL).
      ONLY  optional comma list of platforms to handle in this run (instagram,threads,facebook).
      SLUGS optional comma list of post slugs to handle in this run.
-queue.json: list of posts with fields slug, image (file name), caption, threads_text, optional threads_reply
+queue.json: list of posts with fields slug, image (file name) or images (list of file names = carousel/gallery, 2-10), caption, threads_text, optional threads_reply
             (text posted as a reply under the Threads post, e.g. a quiz answer; id in ids.threads_reply), publish_at (ISO UTC),
             approved (bool, set only after Elena's OK), status, ids.
 Each platform is handled on its own:
@@ -90,6 +90,32 @@ def post_threads_reply(parent_id, text):
     wait_ready(TH, c['id'], t, 'status')
     return call(f'{TH}/me/threads_publish', {'creation_id': c['id'], 'access_token': t})['id']
 
+# ---- carousels (gallery posts): queue entry has "images": [..] instead of "image" ----
+def post_instagram_carousel(urls, caption):
+    kids = []
+    for u in urls:
+        c = call(f'{IG}/{IG_USER_ID}/media', with_token({'image_url': u, 'is_carousel_item': 'true'}))
+        kids.append(c['id'])
+    for k in kids: wait_ready(IG, k, page_token())
+    c = call(f'{IG}/{IG_USER_ID}/media', with_token({'media_type': 'CAROUSEL', 'children': ','.join(kids), 'caption': caption}))
+    wait_ready(IG, c['id'], page_token())
+    return call(f'{IG}/{IG_USER_ID}/media_publish', with_token({'creation_id': c['id']}))['id']
+
+def post_threads_carousel(urls, text):
+    t = os.environ.get('THREADS_TOKEN', '')
+    kids = [call(f'{TH}/me/threads', {'media_type': 'IMAGE', 'image_url': u, 'is_carousel_item': 'true', 'access_token': t})['id'] for u in urls]
+    for k in kids: wait_ready(TH, k, t, 'status')
+    c = call(f'{TH}/me/threads', {'media_type': 'CAROUSEL', 'children': ','.join(kids), 'text': text, 'access_token': t})
+    wait_ready(TH, c['id'], t, 'status')
+    return call(f'{TH}/me/threads_publish', {'creation_id': c['id'], 'access_token': t})['id']
+
+def post_facebook_carousel(urls, caption):
+    # Multi-photo Page post: upload photos unpublished, then one feed post that attaches them.
+    ids = [call(FB_PHOTOS, with_token({'url': u, 'published': 'false'}))['id'] for u in urls]
+    params = {'message': caption}
+    for i, fid in enumerate(ids): params[f'attached_media[{i}]'] = json.dumps({'media_fbid': fid})
+    return call(f'https://graph.facebook.com/v27.0/{FB_PAGE_ID}/feed', with_token(params))['id']
+
 def need_reply(p):
     return bool(p.get('threads_reply')) and not p.get('ids', {}).get('threads_reply')
 
@@ -115,6 +141,13 @@ def overall(p):
     return 'published' if done == len(PLATFORMS) else ('partial' if done else 'failed')
 
 def send(plat, p, url):
+    if isinstance(url, list):
+        if plat == 'instagram': return post_instagram_carousel(url, p['caption'])
+        if plat == 'threads':
+            if len(p['threads_text']) > THREADS_MAX:
+                raise RuntimeError(f"threads_text is {len(p['threads_text'])} characters, Threads allows {THREADS_MAX}; not sent")
+            return post_threads_carousel(url, p['threads_text'])
+        return post_facebook_carousel(url, p['caption'])
     if plat == 'instagram': return post_instagram(url, p['caption'])
     if plat == 'threads':
         if len(p['threads_text']) > THREADS_MAX:
@@ -123,6 +156,7 @@ def send(plat, p, url):
     return post_facebook(url, p['caption'])
 
 def describe(plat, url):
+    if isinstance(url, list): return f'carousel of {len(url)} images: ' + ', '.join(url)
     if plat == 'instagram': return f'POST {IG}/{IG_USER_ID}/media fields=image_url,caption image_url={url} -> POST {IG}/{IG_USER_ID}/media_publish'
     if plat == 'threads': return f'POST {TH}/me/threads fields=media_type,image_url,text image_url={url} -> POST {TH}/me/threads_publish'
     return f'POST {FB_PHOTOS} fields=url,message url={url}'
@@ -145,7 +179,7 @@ def main(qpath, dry=False):
         todo = [x for x in only if not get_id(p, x)]
         reply_due = 'threads' in only and need_reply(p)
         if not todo and not reply_due: continue
-        url = f"{base}/{p['image']}"
+        url = [f"{base}/{x}" for x in p['images']] if p.get('images') else f"{base}/{p['image']}"
         if dry:
             print('would publish', p['slug'], url)
             for x in todo: print(f'  {x}: {describe(x, url)}')

@@ -30,6 +30,21 @@
   "b1.make-progress": "c1-make",
   "a2.take-a-break": "r1-take-a-break",
   "a2.make-friends": "c1-make",
-  "b1.make-an-appointment": "c1-make"
+  "b1.make-an-appointment": "c1-make",
+  "a2.take-a-seat": "c2-take",
+  "a2.take-your-time": "c2-take",
+  "b1.take-notes": "c2-take",
+  "b1.take-a-risk": "c2-take",
+  "b1.take-part-in": "c2-take",
+  "a2.have-breakfast": "c3-have",
+  "a2.have-a-shower": "c3-have",
+  "a2.have-a-look": "c3-have",
+  "a2.have-fun": "c3-have",
+  "b1.have-a-chat": "c3-have",
+  "a2.do-homework": "c4-do",
+  "a2.do-the-dishes": "c4-do",
+  "a2.do-the-shopping": "c4-do",
+  "a2.do-exercise": "c4-do",
+  "a2.do-your-best": "c4-do"
  }
 }

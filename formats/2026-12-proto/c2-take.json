@@ -1,0 +1,112 @@
+{
+ "slug": "c2-take",
+ "format": "carousel",
+ "card": {
+  "bg_items": [
+   "#B4EAF6",
+   "#DDF3D0",
+   "#FFE1D2",
+   "#E6DCFB",
+   "#FFF0B3"
+  ],
+  "bg_final": "#094ECD",
+  "dot_final": "#3B6FE0",
+  "final_cta": "Сохраните 📌",
+  "bg": "#FF9EC4",
+  "line": "#F06FA0",
+  "cover_note": "один глагол",
+  "cover_title": [
+   "5 сочетаний",
+   "с take"
+  ],
+  "items": [
+   {
+    "note": "вежливое «присядьте»",
+    "en": "take a seat",
+    "ru": "присесть, садиться (вежливо)",
+    "ex": [
+     "Please take a seat.",
+     "The doctor will see you soon."
+    ],
+    "ex_ru": [
+     "Присаживайтесь, пожалуйста.",
+     "Врач скоро вас примет."
+    ]
+   },
+   {
+    "note": "не спешить",
+    "en": "take your time",
+    "ru": "не торопиться, не спешить",
+    "ex": [
+     "We have lots of time.",
+     "Take your time."
+    ],
+    "ex_ru": [
+     "У нас много времени. Не торопись."
+    ]
+   },
+   {
+    "note": "на лекции",
+    "en": "take notes",
+    "ru": "делать записи, конспектировать",
+    "ex": [
+     "Take notes during the lecture —",
+     "the test is next week."
+    ],
+    "ex_ru": [
+     "Конспектируй лекцию — тест на",
+     "следующей неделе."
+    ]
+   },
+   {
+    "note": "рискнуть",
+    "en": "take a risk",
+    "ru": "рискнуть, пойти на риск",
+    "ex": [
+     "Starting your own company",
+     "means taking a risk."
+    ],
+    "ex_ru": [
+     "Открыть свою компанию — значит пойти",
+     "на риск."
+    ]
+   },
+   {
+    "note": "участвовать",
+    "en": "take part in",
+    "ru": "принимать участие в",
+    "ex": [
+     "More than 200 runners took",
+     "part in the race."
+    ],
+    "ex_ru": [
+     "В забеге приняли участие более 200",
+     "бегунов."
+    ]
+   }
+  ],
+  "final_note": "шпаргалка: take",
+  "final_rows": [
+   [
+    "take a seat",
+    "присесть"
+   ],
+   [
+    "take your time",
+    "не торопиться"
+   ],
+   [
+    "take notes",
+    "делать записи"
+   ],
+   [
+    "take a risk",
+    "рискнуть"
+   ],
+   [
+    "take part in",
+    "принимать участие в"
+   ]
+  ]
+ }
+}

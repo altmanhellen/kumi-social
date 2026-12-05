@@ -1,0 +1,110 @@
+{
+ "slug": "c3-have",
+ "format": "carousel",
+ "card": {
+  "bg_items": [
+   "#B4EAF6",
+   "#DDF3D0",
+   "#FFE1D2",
+   "#E6DCFB",
+   "#FFF0B3"
+  ],
+  "bg_final": "#094ECD",
+  "dot_final": "#3B6FE0",
+  "final_cta": "Сохраните 📌",
+  "bg": "#7FD4A8",
+  "line": "#4FB683",
+  "cover_note": "один глагол",
+  "cover_title": [
+   "5 сочетаний",
+   "с have"
+  ],
+  "items": [
+   {
+    "note": "завтрак",
+    "en": "have breakfast",
+    "ru": "завтракать",
+    "ex": [
+     "I usually have breakfast at",
+     "seven o'clock."
+    ],
+    "ex_ru": [
+     "Обычно я завтракаю в семь часов."
+    ],
+    "size": 120
+   },
+   {
+    "note": "душ",
+    "en": "have a shower",
+    "ru": "принять душ",
+    "ex": [
+     "I always have a shower after",
+     "the gym."
+    ],
+    "ex_ru": [
+     "Я всегда принимаю душ после спортзала."
+    ],
+    "size": 118
+   },
+   {
+    "note": "взглянуть",
+    "en": "have a look",
+    "ru": "взглянуть, посмотреть",
+    "ex": [
+     "Can I have a look at your",
+     "photos?"
+    ],
+    "ex_ru": [
+     "Можно взглянуть на твои фото?"
+    ]
+   },
+   {
+    "note": "веселиться",
+    "en": "have fun",
+    "ru": "веселиться, хорошо проводить время",
+    "ex": [
+     "The children had fun at the",
+     "beach."
+    ],
+    "ex_ru": [
+     "Дети отлично повеселились на пляже."
+    ]
+   },
+   {
+    "note": "поболтать",
+    "en": "have a chat",
+    "ru": "поболтать",
+    "ex": [
+     "Let's have a chat over coffee",
+     "after work."
+    ],
+    "ex_ru": [
+     "Давай поболтаем за кофе после работы."
+    ]
+   }
+  ],
+  "final_note": "шпаргалка: have",
+  "final_rows": [
+   [
+    "have breakfast",
+    "завтракать"
+   ],
+   [
+    "have a shower",
+    "принять душ"
+   ],
+   [
+    "have a look",
+    "взглянуть"
+   ],
+   [
+    "have fun",
+    "веселиться"
+   ],
+   [
+    "have a chat",
+    "поболтать"
+   ]
+  ]
+ }
+}

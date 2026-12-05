@@ -1,0 +1,118 @@
+{
+ "slug": "c4-do",
+ "format": "carousel",
+ "card": {
+  "bg_items": [
+   "#B4EAF6",
+   "#DDF3D0",
+   "#FFE1D2",
+   "#E6DCFB",
+   "#FFF0B3"
+  ],
+  "bg_final": "#094ECD",
+  "dot_final": "#3B6FE0",
+  "final_cta": "Сохраните 📌",
+  "bg": "#FFB35C",
+  "line": "#F28C28",
+  "cover_note": "один глагол",
+  "cover_title": [
+   "5 сочетаний",
+   "с do"
+  ],
+  "items": [
+   {
+    "note": "домашка — не make",
+    "en": "do homework",
+    "ru": "делать домашнее задание",
+    "ex": [
+     "I usually do my homework",
+     "after dinner."
+    ],
+    "ex_ru": [
+     "Обычно я делаю домашнее задание",
+     "после ужина."
+    ],
+    "wrong": "make homework",
+    "wrong_w": 370
+   },
+   {
+    "note": "посуда",
+    "en": "do the dishes",
+    "ru": "мыть посуду",
+    "ex": [
+     "Who's going to do the dishes",
+     "tonight?"
+    ],
+    "ex_ru": [
+     "Кто сегодня будет мыть посуду?"
+    ],
+    "size": 118
+   },
+   {
+    "note": "покупки тоже do",
+    "en": "do the shopping",
+    "ru": "ходить за покупками, закупаться",
+    "ex": [
+     "My dad usually does the",
+     "shopping on Fridays."
+    ],
+    "ex_ru": [
+     "Папа обычно закупается продуктами",
+     "по пятницам."
+    ],
+    "size": 118,
+    "wrong": "make shopping",
+    "wrong_w": 330
+   },
+   {
+    "note": "спорт, зарядка",
+    "en": "do exercise",
+    "ru": "заниматься спортом",
+    "ex": [
+     "My grandma does exercise in",
+     "the park every morning."
+    ],
+    "ex_ru": [
+     "Моя бабушка каждое утро занимается",
+     "зарядкой в парке."
+    ]
+   },
+   {
+    "note": "постараться",
+    "en": "do your best",
+    "ru": "сделать всё возможное, постараться",
+    "ex": [
+     "Don't worry about the result.",
+     "Just do your best."
+    ],
+    "ex_ru": [
+     "Не переживай о результате. Просто",
+     "постарайся."
+    ]
+   }
+  ],
+  "final_note": "шпаргалка: do",
+  "final_rows": [
+   [
+    "do homework",
+    "делать домашнее задание"
+   ],
+   [
+    "do the dishes",
+    "мыть посуду"
+   ],
+   [
+    "do the shopping",
+    "ходить за покупками"
+   ],
+   [
+    "do exercise",
+    "заниматься спортом"
+   ],
+   [
+    "do your best",
+    "сделать всё возможное"
+   ]
+  ]
+ }
+}
