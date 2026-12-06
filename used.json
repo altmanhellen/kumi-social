@@ -50,6 +50,13 @@
   "b1.say-a-few-words": "c5-holidays",
   "b1.absolutely-delicious": "c5-holidays",
   "b2.smile-broadly": "c5-holidays",
-  "b1.come-true": "c5-holidays, r2-come-true"
+  "b1.come-true": "c5-holidays, r2-come-true",
+  "b1.take-medicine": "w49-01-take-medicine",
+  "b1.keep-a-secret": "w49-02-keep-a-secret",
+  "b1.by-accident": "w49-03-accident-purpose",
+  "b1.on-purpose": "w49-03-accident-purpose",
+  "a2.pack-a-suitcase": "w49-04-travel",
+  "a2.book-a-flight": "w49-04-travel",
+  "b1.travel-light": "w49-04-travel"
  }
 }
