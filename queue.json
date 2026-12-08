@@ -248,7 +248,16 @@
   "threads_text": "Как говорить о деньгах по-английски? 💰 «Делать деньги» — do money? Нет, деньги в английском make.\n\n💸 make money — зарабатывать деньги\nMy brother makes money by selling old bikes online.\n\n💸 save money — копить деньги, экономить\nWe're saving money for a new car.\n\n💸 borrow money — занять денег\nCan I borrow some money? I'll give it back on Friday.\n\nА вы сейчас на что копите? 👇",
   "publish_at": "2026-12-08T17:00:00+00:00",
   "approved": true,
-  "status": "draft"
+  "status": "published",
+  "ids": {
+   "instagram": "18184062286438370",
+   "threads": "18040511006884964"
+  },
+  "status_instagram": "published",
+  "status_threads": "published",
+  "facebook_post_id": "1471238842734444_122118463167541189",
+  "status_facebook": "published",
+  "published_at": "2026-12-08T17:00:34.776511+00:00"
  },
  {
   "slug": "c1-make",
