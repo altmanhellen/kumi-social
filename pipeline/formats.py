@@ -107,9 +107,18 @@ def reel_frames(spec, out):
     f.append(s)
     # 5 outro
     s = S.dots(c['bg_out'], c['dot_out'], seed=4).replace(f'height="1350"', 'height="1920"')
-    s += f'<g transform="translate(270 640) scale(2)">{logo(0, 0)}</g>'
-    s += hand(540, 1040, c['outro_note'], 80, fill=INK, anchor='middle')
-    s += T(540, 1160, c['outro'], 56, anchor='middle')
+    if c.get('outro_xmas'):
+        # Elena 16.12 (Figma edits): white text, Caveat 100, Christmas tree + colourful garland
+        deco = json.load(open(pathlib.Path(__file__).with_name('xmas_deco.json')))
+        s += f'<g>{deco["garland"]}</g>'
+        s += f'<g transform="translate(270 380) scale(2)">{logo(0, 0)}</g>'
+        s += hand(540, 800, c['outro_note'], 100, fill='#FFFFFF', anchor='middle')
+        s += T(540, 910, c['outro'], 56, fill='#FFFFFF', anchor='middle')
+        s += f'<g transform="translate(240 960)">{deco["tree"]}</g>'
+    else:
+        s += f'<g transform="translate(270 640) scale(2)">{logo(0, 0)}</g>'
+        s += hand(540, 1040, c['outro_note'], 80, fill=INK, anchor='middle')
+        s += T(540, 1160, c['outro'], 56, anchor='middle')
     f.append(s)
     names = []
     for k, body in enumerate(f, 1):

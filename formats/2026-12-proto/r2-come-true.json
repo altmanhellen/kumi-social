@@ -26,8 +26,8 @@
   ],
   "bg_out": "#E5484D",
   "dot_out": "#F07A7E",
-  "outro_note": "с наступающим!",
-  "outro": "ещё 325 сочетаний — в Kumi",
+  "outro_note": "С наступающим!",
+  "outro": "Ещё 325 сочетаний — в Kumi",
   "durations": [
    2.2,
    2.4,
@@ -36,6 +36,7 @@
    2.6
   ],
   "wrong_size": 80,
-  "right_size": 118
+  "right_size": 118,
+  "outro_xmas": true
  }
 }
