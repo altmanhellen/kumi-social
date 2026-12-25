@@ -4,7 +4,7 @@ Auth: tokens are injected by the environment's network secrets as 'Authorization
 Env: MEDIA_BASE (public base URL of the images, e.g. raw GitHub URL).
      ONLY  optional comma list of platforms to handle in this run (instagram,threads,facebook).
      SLUGS optional comma list of post slugs to handle in this run.
-queue.json: list of posts with fields slug, image (file name) or images (list of file names = carousel/gallery, 2-10), caption, threads_text, optional threads_reply
+queue.json: list of posts with fields slug, image (file name) or images (list of file names = carousel/gallery, 2-10) or video (.mp4 = reel: IG REELS, Threads VIDEO, FB Page video), caption, threads_text, optional threads_reply
             (text posted as a reply under the Threads post, e.g. a quiz answer; id in ids.threads_reply), publish_at (ISO UTC),
             approved (bool, set only after Elena's OK), status, ids.
 Each platform is handled on its own:
@@ -39,8 +39,8 @@ def call(url, params, method='POST'):
         body = e.read().decode('utf-8', 'replace')[:400]
         raise RuntimeError(f'HTTP {e.code}: {body}') from None
 
-def wait_ready(base, cid, token, field='status_code'):
-    for _ in range(30):
+def wait_ready(base, cid, token, field='status_code', tries=30):
+    for _ in range(tries):
         s = call(f'{base}/{cid}', {'fields': field, 'access_token': token} if token else {'fields': field}, 'GET')
         if s.get(field) in ('FINISHED', None): return
         if s.get(field) == 'ERROR': raise RuntimeError(f'container {cid} error')
@@ -116,6 +116,23 @@ def post_facebook_carousel(urls, caption):
     for i, fid in enumerate(ids): params[f'attached_media[{i}]'] = json.dumps({'media_fbid': fid})
     return call(f'https://graph.facebook.com/v27.0/{FB_PAGE_ID}/feed', with_token(params))['id']
 
+# ---- video (reels): queue entry has "video": "<file>.mp4" instead of "image" ----
+def post_instagram_reel(video_url, caption):
+    c = call(f'{IG}/{IG_USER_ID}/media', with_token({'media_type': 'REELS', 'video_url': video_url, 'caption': caption, 'share_to_feed': 'true'}))
+    wait_ready(IG, c['id'], page_token(), tries=120)  # video processing can take minutes
+    return call(f'{IG}/{IG_USER_ID}/media_publish', with_token({'creation_id': c['id']}))['id']
+
+def post_threads_video(video_url, text):
+    t = os.environ.get('THREADS_TOKEN', '')
+    c = call(f'{TH}/me/threads', {'media_type': 'VIDEO', 'video_url': video_url, 'text': text, 'access_token': t})
+    wait_ready(TH, c['id'], t, 'status', tries=120)
+    return call(f'{TH}/me/threads_publish', {'creation_id': c['id'], 'access_token': t})['id']
+
+def post_facebook_video(video_url, caption):
+    # Page video post from a public URL (Facebook downloads it).
+    r = call(f'https://graph.facebook.com/v27.0/{FB_PAGE_ID}/videos', with_token({'file_url': video_url, 'description': caption}))
+    return r.get('post_id') or r['id']
+
 def need_reply(p):
     return bool(p.get('threads_reply')) and not p.get('ids', {}).get('threads_reply')
 
@@ -141,6 +158,13 @@ def overall(p):
     return 'published' if done == len(PLATFORMS) else ('partial' if done else 'failed')
 
 def send(plat, p, url):
+    if p.get('video'):
+        if plat == 'instagram': return post_instagram_reel(url, p['caption'])
+        if plat == 'threads':
+            if len(p['threads_text']) > THREADS_MAX:
+                raise RuntimeError(f"threads_text is {len(p['threads_text'])} characters, Threads allows {THREADS_MAX}; not sent")
+            return post_threads_video(url, p['threads_text'])
+        return post_facebook_video(url, p['caption'])
     if isinstance(url, list):
         if plat == 'instagram': return post_instagram_carousel(url, p['caption'])
         if plat == 'threads':
@@ -179,7 +203,7 @@ def main(qpath, dry=False):
         todo = [x for x in only if not get_id(p, x)]
         reply_due = 'threads' in only and need_reply(p)
         if not todo and not reply_due: continue
-        url = [f"{base}/{x}" for x in p['images']] if p.get('images') else f"{base}/{p['image']}"
+        url = [f"{base}/{x}" for x in p['images']] if p.get('images') else f"{base}/{p.get('video') or p['image']}"
         if dry:
             print('would publish', p['slug'], url)
             for x in todo: print(f'  {x}: {describe(x, url)}')
