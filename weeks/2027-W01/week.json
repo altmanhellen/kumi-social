@@ -1,0 +1,168 @@
+{
+ "week": "2027-W01",
+ "status": "draft, waiting for Elena's OK",
+ "posts": [
+  {
+   "slug": "w01-01-set-a-goal",
+   "rubric": "Как сказать…?",
+   "level": "B1",
+   "phrase": "set a goal",
+   "ids": [
+    "b1.set-a-goal"
+   ],
+   "publish_at": "2027-01-06T17:00:00+00:00",
+   "layout": "swap",
+   "card": {
+    "bg": "#FFCB3D",
+    "line": "#F29A1F",
+    "tag": "Put или set?",
+    "pre": "I",
+    "wrong": "put",
+    "wrong_x": 290,
+    "wrong_w": 230,
+    "right": "set",
+    "right_x": 300,
+    "post": "a goal",
+    "ru": "Я поставил цель"
+   },
+   "caption": "«Поставить цель» — put a goal? 🎯 Звучит, будто цель ставят на полку. В английском цель «устанавливают»: set.\n\n❌ put a goal\n✅ set a goal — поставить цель\n\nAt the start of the year, I set a goal: read twenty books.\n(В начале года я поставил цель: прочитать двадцать книг)\n\nА вы уже set a goal на этот год? Пишите в комментариях 👇\n\n#английский #учиманглийский #коллокации #englishcollocations #разговорныйанглийский",
+   "threads_text": "«Поставить цель» — put a goal? 🎯 Звучит, будто цель ставят на полку. В английском цель «устанавливают»: set.\n\n❌ put a goal\n✅ set a goal — поставить цель\n\nAt the start of the year, I set a goal: read twenty books.\n(В начале года я поставил цель: прочитать двадцать книг)\n\nА вы уже set a goal на этот год? Пишите в комментариях 👇"
+  },
+  {
+   "slug": "w01-02-save-waste-time",
+   "rubric": "Ловушка",
+   "level": "B1",
+   "phrase": "save time / waste time",
+   "ids": [
+    "b1.save-time",
+    "b1.waste-time"
+   ],
+   "publish_at": "2027-01-07T17:00:00+00:00",
+   "layout": "versus",
+   "card": {
+    "bg": "#B4EAF6",
+    "tag": "Про время",
+    "a_note": "экономить",
+    "a": [
+     "save",
+     "time"
+    ],
+    "b_note": "терять зря",
+    "b": [
+     "waste",
+     "time"
+    ],
+    "fill2": "#FFE58A",
+    "note_size": 56
+   },
+   "caption": "«Терять время» — lose time? 🪤 Ловушка: в английском время не теряют, а тратят впустую.\n\n❌ lose time\n✅ waste time — тратить время впустую\n✅ save time — экономить время\n\n💬 Stop wasting time and start your essay!\n(Хватит терять время, садись за эссе!)\n💬 Cooking for the whole week on Sunday saves me a lot of time.\n(Готовка на всю неделю в воскресенье экономит мне кучу времени)\n\nНа что вы чаще всего waste time? 👇\n\n#английский #учиманглийский #коллокации #englishcollocations #разговорныйанглийский",
+   "threads_text": "«Терять время» — lose time? 🪤 Ловушка: в английском время не теряют, а тратят впустую.\n\n❌ lose time\n✅ waste time — тратить время впустую\n✅ save time — экономить время\n\n💬 Stop wasting time and start your essay!\n(Хватит терять время, садись за эссе!)\n💬 Cooking for the whole week on Sunday saves me a lot of time.\n(Готовка на всю неделю в воскресенье экономит мне кучу времени)\n\nНа что вы чаще всего waste time? 👇"
+  },
+  {
+   "slug": "w01-03-catch-a-cold",
+   "rubric": "Квиз",
+   "level": "A2",
+   "phrase": "catch a cold",
+   "ids": [
+    "a2.catch-a-cold"
+   ],
+   "publish_at": "2027-01-09T17:00:00+00:00",
+   "layout": "quiz",
+   "card": {
+    "bg": "#FFD9E8",
+    "line": "#F5A9C6",
+    "note": "Мама зимой:",
+    "q": [
+     "«Надень шапку,",
+     "а то простудишься!»"
+    ],
+    "options": [
+     "take a cold",
+     "catch a cold"
+    ],
+    "foot": "Ответ — в подписи к посту",
+    "q_size": 74,
+    "q_lh": 90
+   },
+   "caption": "Квиз 🧩\nМама зимой: «Надень шапку, а то простудишься!» 🧣\nКак сказать «простудиться»?\n\n🔸 Put on a hat, or you'll take a cold.\n🔸 Put on a hat, or you'll catch a cold.\n\nПишите ответ в комментариях 👇\n\n.\n.\n.\n✅ Правильно: catch a cold. Простуду в английском «ловят».\n\nI caught a cold after I walked home in the rain.\n(Я простудился, когда шёл домой под дождём)\n\n#английский #учиманглийский #квиз #коллокации #englishcollocations",
+   "threads_text": "Квиз 🧩\nМама зимой: «Надень шапку, а то простудишься!» 🧣\nКак сказать «простудиться»?\n\n🔸 Put on a hat, or you'll take a cold.\n🔸 Put on a hat, or you'll catch a cold.\n\nПишите ответ в комментариях 👇",
+   "threads_reply": "✅ Правильно: catch a cold. Простуду в английском «ловят».\n\nI caught a cold after I walked home in the rain.\n(Я простудился, когда шёл домой под дождём)"
+  },
+  {
+   "slug": "w01-04-healthy-year",
+   "rubric": "Подборка",
+   "level": "B1",
+   "phrase": "keep fit / eat healthily / lead a healthy lifestyle",
+   "ids": [
+    "b1.keep-fit",
+    "b1.eat-healthily",
+    "b2.lead-a-healthy-lifestyle"
+   ],
+   "publish_at": "2027-01-11T17:00:00+00:00",
+   "layout": "list",
+   "card": {
+    "bg": "#138A55",
+    "moon": false,
+    "emoji_badge": "✓",
+    "note": "обещания себе",
+    "title": [
+     "Новый год —",
+     "новые привычки"
+    ],
+    "wrong": "hold the form",
+    "wrong_w": 280,
+    "wrong_note": "",
+    "items": [
+     [
+      "keep fit",
+      "поддерживать форму"
+     ],
+     [
+      "eat healthily",
+      "правильно питаться"
+     ],
+     [
+      "lead a healthy lifestyle",
+      "вести здоровый образ жизни"
+     ]
+    ]
+   },
+   "caption": "«Держать форму» — hold the form? Так скорее говорят про бланк, а не про тело. 💪\n\nТри фразы для новогодних обещаний себе:\n\n✅ keep fit — поддерживать форму\n✅ eat healthily — правильно питаться\n✅ lead a healthy lifestyle — вести здоровый образ жизни\n\nMy grandparents keep fit by walking every day.\n(Бабушка с дедушкой поддерживают форму ежедневными прогулками)\n\n📌 Сохраните на весь год.\nВсе 326 сочетаний — в Kumi, ссылка в профиле.\n\n#английский #учиманглийский #коллокации #englishcollocations #разговорныйанглийский",
+   "threads_text": "«Держать форму» — hold the form? Так скорее говорят про бланк, а не про тело. 💪\n\nТри фразы для новогодних обещаний себе:\n\n✅ keep fit — поддерживать форму\n✅ eat healthily — правильно питаться\n✅ lead a healthy lifestyle — вести здоровый образ жизни\n\nMy grandparents keep fit by walking every day.\n(Бабушка с дедушкой поддерживают форму ежедневными прогулками)\n\n📌 Сохраните на весь год."
+  },
+  {
+   "slug": "w01-05-keep-in-touch",
+   "rubric": "Как сказать…?",
+   "level": "B1",
+   "phrase": "keep in touch / lose touch",
+   "ids": [
+    "b1.keep-in-touch",
+    "b2.lose-touch"
+   ],
+   "publish_at": "2027-01-12T17:00:00+00:00",
+   "layout": "pair",
+   "card": {
+    "bg": "#E6DCFF",
+    "dot": "#C3AEF5",
+    "bg2": "#CDB8F8",
+    "wave": "#6B4FD8",
+    "seed": 9,
+    "note1": "связь в английском держат",
+    "big1": "keep in touch",
+    "size1": 118,
+    "ru1": "поддерживать связь",
+    "note2": "а если потерялись —",
+    "big2": "lose touch",
+    "size2": 128,
+    "ru2": "потерять связь",
+    "badge_note": "не теряться",
+    "badge": [
+     "= keep",
+     "in touch"
+    ]
+   },
+   "caption": "«Давай не теряться!» — как сказать по-английски? 📱 Связь в английском «держат»: keep in touch.\n\n✅ keep in touch — поддерживать связь\n\nHere's my email. Let's keep in touch after the course ends.\n(Вот мой адрес. Давай не теряться после окончания курса)\n\nА если связь всё-таки пропала — lose touch.\n\nWe lost touch after she moved to Canada.\n(Мы потеряли связь после того, как она переехала в Канаду)\n\nС кем вы давно lost touch и хотели бы написать? 👇\nВ Kumi 326 таких сочетаний, первые 30 бесплатно. Ссылка в профиле.\n\n#английский #учиманглийский #коллокации #englishcollocations #разговорныйанглийский",
+   "threads_text": "«Давай не теряться!» — как сказать по-английски? 📱 Связь в английском «держат»: keep in touch.\n\n✅ keep in touch — поддерживать связь\n\nHere's my email. Let's keep in touch after the course ends.\n(Вот мой адрес. Давай не теряться после окончания курса)\n\nА если связь всё-таки пропала — lose touch.\n\nWe lost touch after she moved to Canada.\n(Мы потеряли связь после того, как она переехала в Канаду)\n\nС кем вы давно lost touch и хотели бы написать? 👇"
+  }
+ ]
+}

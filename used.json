@@ -57,6 +57,15 @@
   "b1.on-purpose": "w49-03-accident-purpose",
   "a2.pack-a-suitcase": "w49-04-travel",
   "a2.book-a-flight": "w49-04-travel",
-  "b1.travel-light": "w49-04-travel"
+  "b1.travel-light": "w49-04-travel",
+  "b1.set-a-goal": "w01-01-set-a-goal",
+  "b1.save-time": "w01-02-save-waste-time",
+  "b1.waste-time": "w01-02-save-waste-time",
+  "a2.catch-a-cold": "w01-03-catch-a-cold",
+  "b1.keep-fit": "w01-04-healthy-year",
+  "b1.eat-healthily": "w01-04-healthy-year",
+  "b2.lead-a-healthy-lifestyle": "w01-04-healthy-year",
+  "b1.keep-in-touch": "w01-05-keep-in-touch",
+  "b2.lose-touch": "w01-05-keep-in-touch"
  }
 }

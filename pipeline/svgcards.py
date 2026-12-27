@@ -158,7 +158,7 @@ def L_quiz(c):
     # question + two answer buttons; answer goes in the caption
     s = lattice(c.get('bg', '#B4EAF6'), c.get('line', '#7FCBE0')) + logo() + tag('Квиз', 800, 62, 210, fill=YELLOW, rot=-3)
     s += card(80, 250, 920, 360, rot=2)
-    s += f'<g transform="rotate(2 540 430)">' + hand(140, 360, c['note'], 60) + lines(140, 470, c['q'], 92, 100) + '</g>'
+    s += f'<g transform="rotate(2 540 430)">' + hand(140, 360, c['note'], 60) + lines(140, 470, c['q'], c.get('q_size', 92), c.get('q_lh', 100)) + '</g>'
     y = 700
     for letter, opt in zip('AB', c['options']):
         s += card(110, y, 860, 170, fill=c.get('opt_fill', '#C9B6F2'), rot=-1, r=36)
