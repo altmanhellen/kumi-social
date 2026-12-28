@@ -401,7 +401,16 @@
   "threads_text": "«Пить лекарство» — drink medicine? 💊 Так говорят только про микстуру, и то редко. Лекарство в английском «берут»: take.\n\n❌ drink medicine\n✅ take medicine — принимать лекарство\n\nTake this medicine three times a day after meals.\n(Принимайте это лекарство три раза в день после еды)\n\nGrandpa often forgets things, so I remind him to take his medicine every morning.\n(Дедушка часто всё забывает, поэтому я каждое утро напоминаю ему принять лекарство)\n\n📌 Сохраните, сезон простуд в разгаре.",
   "publish_at": "2026-12-28T17:00:00+00:00",
   "approved": true,
-  "status": "draft"
+  "status": "published",
+  "ids": {
+   "instagram": "18481576747140077",
+   "threads": "17993441687878066"
+  },
+  "status_instagram": "published",
+  "status_threads": "published",
+  "facebook_post_id": "1471238842734444_122123944941541189",
+  "status_facebook": "published",
+  "published_at": "2026-12-28T17:00:40.885856+00:00"
  },
  {
   "slug": "w49-02-keep-a-secret",
