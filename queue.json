@@ -439,7 +439,16 @@
   "threads_text": "«Случайно» и «нарочно» — две ловушки с предлогами. 🪤 Не by purpose и не on accident:\n\n✅ by accident — случайно\n✅ on purpose — нарочно, специально\n\n💬 I lost all my holiday photos by accident.\n(Я случайно потерял все фото из отпуска)\n💬 He left the door open on purpose.\n(Он нарочно оставил дверь открытой)\n\nА вы что-нибудь удаляли by accident? 👇",
   "publish_at": "2026-12-30T17:00:00+00:00",
   "approved": true,
-  "status": "draft"
+  "status": "published",
+  "ids": {
+   "instagram": "18120147989152836",
+   "threads": "18115965011350723"
+  },
+  "status_instagram": "published",
+  "status_threads": "published",
+  "facebook_post_id": "1471238842734444_122124414657541189",
+  "status_facebook": "published",
+  "published_at": "2026-12-30T17:00:43.002300+00:00"
  },
  {
   "slug": "w49-04-travel",
